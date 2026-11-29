@@ -1,0 +1,33 @@
+Environment variables and secrets
+
+.env
+.env.*
+
+Python cache files
+
+pycache/
+*.py[cod]
+
+Virtual environment
+
+venv/
+.venv/
+
+Jupyter Notebook checkpoints
+
+.ipynb_checkpoints/
+
+IDE settings
+
+.vscode/
+
+System files
+
+.DS_Store
+Thumbs.db
+
+output/
+outputs/chroma_store/
+
+data/patient_records.csv
+data/patient_records_clean.csv
