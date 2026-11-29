@@ -1,0 +1,14 @@
+Self-Attention Explanation :
+Self Attention is a meachanism that helps a model understand the relationship between different positions in an mRNA sequence.
+In this project, we use four nucleotides: A, C, G, and U. Each nucleotides is converted into an embedding vector.
+
+Query(Q): Query represents what Each postion is looking for in other postions.
+Key(K): Key represents the information that each postion provides for matching with a Query.
+Value (V): Value contain the informations that is combined according to the Attention weights.
+
+First, Query and Key matrics are multiplied to calculate Attention scores. These scores are divided by the sequare
+root of the key dimension converts them into Attention weights. Finally, these weights are multipliedby the value 
+matrixto generate the ooutput.
+
+The heatmaps represents the Attention weights between the Attention between the 15 postions of the mRNA sequence
+Brighter and darker atea shows different Attention strenths. Each row represents a Query postion and each column represents a key postion.
