@@ -49,8 +49,8 @@ python run_dashboard.py
 6. Dataset
 
 The project uses a 500-patient dataset for patient risk prediction.
+This project uses a 500-patient synthetic dataset created for educational and testing purposes. The dataset is stored locally in the data/ folder and is not uploaded to GitHub.
 
-Dataset source: Add the actual dataset source here.
 
 7. Output Files
 
