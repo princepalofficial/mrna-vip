@@ -44,7 +44,7 @@ python src/report_generator.py
 
 Run the dashboard:
 
-python src/dashboard.py
+python run_dashboard.py
 
 6. Dataset
 
